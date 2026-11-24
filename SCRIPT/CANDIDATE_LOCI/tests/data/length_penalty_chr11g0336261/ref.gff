@@ -1,0 +1,15 @@
+chr11	EuGene	gene	51408984	51415265	.	+	.	ID=gene:chr11g0335731;Name=chr11g0335731
+chr11	EuGene	mRNA	51408984	51415265	.	+	.	ID=mRNA:chr11g0335731;Parent=gene:chr11g0335731;Name=chr11g0335731
+chr11	EuGene	exon	51408984	51414261	.	+	.	ID=exon:chr11g0335731.1;Parent=mRNA:chr11g0335731
+chr11	EuGene	exon	51414777	51415265	.	+	.	ID=exon:chr11g0335731.utr4;Parent=mRNA:chr11g0335731
+chr11	EuGene	CDS	51409078	51414147	.	+	0	ID=CDS:chr11g0335731.1;Parent=mRNA:chr11g0335731;est_cons=64.5;est_incons=0.0
+chr11	EuGene	five_prime_UTR	51408984	51409077	.	+	.	ID=five_prime_UTR:chr11g0335731.0;Parent=mRNA:chr11g0335731;est_cons=100.0;est_incons=0.0
+chr11	EuGene	three_prime_UTR	51414148	51414261	.	+	.	ID=three_prime_UTR:chr11g0335731.2;Parent=mRNA:chr11g0335731;est_cons=100.0;est_incons=0.0
+chr11	EuGene	three_prime_UTR	51414777	51415265	.	+	.	ID=three_prime_UTR:chr11g0335731.4;Parent=mRNA:chr11g0335731;est_cons=100.0;est_incons=0.0
+chr11	artemis	gene	51735862	51740220	.	-	.	ID=gene:chr11g0336261;Name=chr11g0336261_C
+chr11	artemis	mRNA	51735862	51740220	.	-	.	ID=mRNA:chr11g0336261;Parent=gene:chr11g0336261;Name=chr11g0336261
+chr11	artemis	exon	51735862	51736194	.	-	0	ID=exon{chr11g0336261.1%2Cchr11g0336261.2};Parent=mRNA:chr11g0336261
+chr11	artemis	exon	51736720	51740220	.	-	0	ID=nbis-exon-183;Parent=mRNA:chr11g0336261
+chr11	artemis	CDS	51736720	51740130	.	-	0	ID=agat-cds-340;Parent=mRNA:chr11g0336261;est_cons=100.0;est_incons=0.0
+chr11	artemis	five_prime_UTR	51740131	51740220	.	-	.	ID=five_prime_UTR:chr11g0336261.4;Parent=mRNA:chr11g0336261
+chr11	artemis	three_prime_UTR	51735862	51736194	.	-	.	ID=three_prime_UTR:chr11g0336261.0;Parent=mRNA:chr11g0336261

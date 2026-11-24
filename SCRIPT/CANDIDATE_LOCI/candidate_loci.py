@@ -262,7 +262,7 @@ class CandidateLocus:
         else:
             length_penalty_in_percent=-0.1
         # score favor long stretch of high percentage similarity; and having a somehow similar genomic length
-        self.score = similarity * self.pc_similarity * (1-length_penalty_in_percent)
+        self.score = similarity * self.pc_similarity * (1+length_penalty_in_percent)
         return
     def as_query_target(self)-> str:
          # Determine strand representation

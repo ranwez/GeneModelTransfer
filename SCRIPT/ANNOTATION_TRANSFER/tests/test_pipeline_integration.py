@@ -15,16 +15,25 @@ SNAKEFILE = REPOSITORY_ROOT / "SNAKEMAKE/LRR_transfer.smk"
 
 
 @pytest.mark.integration
-def test_pipeline_declares_and_converts_locus_alignment_exactly_once():
+def test_locus_alignment_is_registered_in_pipeline():
+    """Ensure locusAlignment is registered in both prediction layers."""
     script = GENE_PREDICTION.read_text()
     match = re.search(r'methods="([^"]+)"', script)
     assert match is not None, 'No methods="..." declaration found'
-    methods = match.group(1).split()
-    assert "locusAlignment" in methods
+
+    gene_prediction_methods = match.group(1).split()
+    assert gene_prediction_methods.count("locusAlignment") == 1
 
     snakefile = SNAKEFILE.read_text()
-    assert "annotate_one_{split_id}_locusAlignment.gff" in snakefile
-    assert "annot_locusAlignment.gff" in snakefile
+    match = re.search(
+        r"prediction_methods\s*=\s*\[(.*?)\]",
+        snakefile,
+        re.DOTALL,
+    )
+    assert match is not None, "No prediction_methods declaration found"
+
+    snakemake_methods = re.findall(r'"([^"]+)"', match.group(1))
+    assert snakemake_methods.count("locusAlignment") == 1
 
 
 @pytest.mark.integration

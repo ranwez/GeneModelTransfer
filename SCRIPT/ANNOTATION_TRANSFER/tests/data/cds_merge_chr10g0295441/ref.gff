@@ -1,0 +1,16 @@
+chr10	EuGene	gene	9509362	9518656	.	+	.	ID=gene:chr10g0295441;Name=chr10g0295441
+chr10	EuGene	mRNA	9509362	9518656	.	+	.	ID=mRNA:chr10g0295441;Parent=gene:chr10g0295441;Name=chr10g0295441
+chr10	EuGene	CDS	9509362	9509589	.	+	0	ID=agat-cds-213;Parent=mRNA:chr10g0295441;est_cons=0.0;est_incons=0.0
+chr10	AGAT	exon	9509362	9509589	.	+	.	ID=agat-exon-42;Parent=mRNA:chr10g0295441;est_cons=0.0;est_incons=0.0
+chr10	AGAT	exon	9516339	9516551	.	+	.	ID=agat-exon-43;Parent=mRNA:chr10g0295441;est_cons=0.0;est_incons=0.0
+chr10	EuGene	CDS	9516339	9516551	.	+	0	ID=agat-cds-213;Parent=mRNA:chr10g0295441;est_cons=0.0;est_incons=0.0
+chr10	EuGene	CDS	9516553	9516729	.	+	0	ID=agat-cds-213;Parent=mRNA:chr10g0295441;est_cons=0.0;est_incons=0.0
+chr10	AGAT	exon	9516553	9516729	.	+	.	ID=agat-exon-44;Parent=mRNA:chr10g0295441;est_cons=0.0;est_incons=0.0
+chr10	EuGene	CDS	9516751	9517260	.	+	0	ID=CDS:chr10g0295441.1;Parent=mRNA:chr10g0295441;est_cons=0.0;est_incons=0.0
+chr10	EuGene	exon	9516751	9517302	.	+	0	ID=exon:chr10g0295441.1;Parent=mRNA:chr10g0295441
+chr10	EuGene	exon	9517432	9517662	.	+	0	ID=exon:chr10g0295441.2;Parent=mRNA:chr10g0295441
+chr10	EuGene	CDS	9517441	9517659	.	+	0	ID=CDS:chr10g0295441.2;Parent=mRNA:chr10g0295441;est_cons=0.0;est_incons=0.0
+chr10	EuGene	exon	9517833	9518045	.	+	0	ID=exon:chr10g0295441.3;Parent=mRNA:chr10g0295441
+chr10	EuGene	CDS	9517833	9518045	.	+	0	ID=CDS:chr10g0295441.3;Parent=mRNA:chr10g0295441;est_cons=0.0;est_incons=0.0
+chr10	EuGene	exon	9518048	9518656	.	+	0	ID=exon:chr10g0295441.4;Parent=mRNA:chr10g0295441
+chr10	EuGene	CDS	9518048	9518656	.	+	0	ID=CDS:chr10g0295441.4;Parent=mRNA:chr10g0295441;est_cons=0.0;est_incons=0.0

@@ -1,0 +1,9 @@
+gene:chr10g0295441	locusAlignmentReference	gene	1	9295	.	+	.	ID=gene:chr10g0295441
+gene:chr10g0295441	locusAlignmentReference	mRNA	1	9295	.	+	.	ID=mRNA:chr10g0295441;Parent=gene:chr10g0295441
+gene:chr10g0295441	locusAlignmentReference	CDS	1	228	.	+	0	ID=gene:chr10g0295441_cds1;Parent=mRNA:chr10g0295441
+gene:chr10g0295441	locusAlignmentReference	CDS	6978	7190	.	+	0	ID=gene:chr10g0295441_cds2;Parent=mRNA:chr10g0295441
+gene:chr10g0295441	locusAlignmentReference	CDS	7192	7368	.	+	0	ID=gene:chr10g0295441_cds3;Parent=mRNA:chr10g0295441
+gene:chr10g0295441	locusAlignmentReference	CDS	7390	7899	.	+	0	ID=gene:chr10g0295441_cds4;Parent=mRNA:chr10g0295441
+gene:chr10g0295441	locusAlignmentReference	CDS	8080	8298	.	+	0	ID=gene:chr10g0295441_cds5;Parent=mRNA:chr10g0295441
+gene:chr10g0295441	locusAlignmentReference	CDS	8472	8684	.	+	0	ID=gene:chr10g0295441_cds6;Parent=mRNA:chr10g0295441
+gene:chr10g0295441	locusAlignmentReference	CDS	8687	9295	.	+	0	ID=gene:chr10g0295441_cds7;Parent=mRNA:chr10g0295441
