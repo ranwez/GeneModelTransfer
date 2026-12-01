@@ -394,6 +394,10 @@ class MergeableHSP:
             # (since this likely lead to missing large part of the protein)
             best_prev = -1
             for i in reversed(range(j)):
+                # The cluster may span a larger gap if the selected path skips a bridge.
+                predecessor_end = self.hsps[i].locS_bounds.end
+                if hspj.locS_bounds.start - predecessor_end > self.max_intron_len:
+                    continue
                 # to update with coverage
                 #if (nident[i]+nident[j] < best_ident): # overlap only decrease score so no need to compute them
                 #    if (best_prev_nident[i]+nident[j] < best_ident):
@@ -403,7 +407,7 @@ class MergeableHSP:
                 path_compatible_overlap = self.max_path_overlap(paths[i], j)
                 nident_ij = best_scoring_path_to[i].nb_ident+nident[j]-path_compatible_overlap.max_id_overlap
                 # add penalty for missing genomic region with HSP
-                missed_ij = best_scoring_path_to[i].nb_missed + self.covered_loci_cache.get_coverage(self.hsps[i].locS_bounds.end, hspj.locS_bounds.start )
+                missed_ij = best_scoring_path_to[i].nb_missed + self.covered_loci_cache.get_coverage(predecessor_end, hspj.locS_bounds.start )
                 score_ij = PathScoring.eval(nident_ij, missed_ij)
                 # prefer solution with shorter path limit hsp included in hsp with the same scoring
                 if path_compatible_overlap.compatible and score_ij > best_scoring_path_to[j].score() : #nident_ij > best_ident:
